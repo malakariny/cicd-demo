@@ -1,0 +1,13 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small Node.js website demonstrating CI/CD with GitHub Actions and GitHub Pages.",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
